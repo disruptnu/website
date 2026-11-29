@@ -2,6 +2,8 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
+    { "source": "/quant", "destination": "https://disrupt-quant.fly.dev/quant" },
+    { "source": "/quant/:path*", "destination": "https://disrupt-quant.fly.dev/quant/:path*" },
     { "source": "/((?!assets|logos|fonts).*)", "destination": "/index.html" }
   ]
 }
