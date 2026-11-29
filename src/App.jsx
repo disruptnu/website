@@ -3,7 +3,7 @@ import Home from "./Components/Home";
 import About from "./Components/About";
 import Ventures from "./Components/Ventures";
 import Consulting from "./Components/Consulting";
-import Quant from "./Components/Quant";
+import QuantSite from "./Components/QuantSite";
 import Research from "./Components/Research";
 import Events from "./Components/Events";
 import ImageGallery from "./Components/ImageGallery";
@@ -24,7 +24,7 @@ function App() {
           <Route element={<Layout />}>
             <Route path="/" element={<Home />} />
             <Route path="/consulting" element={<Consulting />} />
-            <Route path="/quant" element={<Quant />} />
+            <Route path="/quant/*" element={<QuantSite />} />
             <Route path="/research" element={<Research />} />
             <Route path="/finnovate" element={<Ventures />} />
             <Route path="/events" element={<Events />} />
