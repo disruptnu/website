@@ -2,6 +2,11 @@
 
 The website for [Disrupt](https://disruptnu.com), Northeastern University's largest undergraduate fintech club.
 
+> [!IMPORTANT]
+> **This repo is no longer updated.** Since November 29, 2026, the website's code lives in [Arsh-Jafri/disrupt-website](https://github.com/Arsh-Jafri/disrupt-website), a private repo. Ask Arsh Jafri for access. That repo also holds the Disrupt-Quant site at [disruptnu.com/quant](https://disruptnu.com/quant).
+>
+> The code here is the site as of April 28, 2026. Make changes in the new repo, not here.
+
 ## Stack
 
 - **Framework:** React 18 + React Router
@@ -29,13 +34,9 @@ Outputs to `dist/`. The Vite image optimizer runs automatically during build.
 
 ## Deploying
 
-The site is hosted on Vercel under the project `disrupt-website`.
+Don't deploy from this repo. Its code is out of date, and running `vercel deploy --prod` here would replace the live site with this older version.
 
-```bash
-npx vercel deploy --prod
-```
-
-Production URL: https://disruptnu.com
+disruptnu.com is hosted on Vercel under the project `disrupt-website`. It deploys automatically when changes are pushed to `main` in [Arsh-Jafri/disrupt-website](https://github.com/Arsh-Jafri/disrupt-website).
 
 ## Project Structure
 
@@ -71,4 +72,4 @@ public/
 - Connor Tessaro
 - Harsh Singh
 
-Last updated April 28, 2026 by Arsh Jafri.
+Last updated November 29, 2026 by Arsh Jafri.
